@@ -1,0 +1,94 @@
+files:
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/added_tokens.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/added_tokens.json
+    sha256: aeafd330d1b60f4c73cd68f669f59ae6e66023772187b64f32dfec8fb9d58a07
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/config.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/config.json
+    sha256: 8d9b2f742c7b53f70aeda9df5f9c16943cbe4a5f5dff90215af4ed886a3a32c5
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/generation_config.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/generation_config.json
+    sha256: 2b4818acc825ace1ce4a9daed9838645d103990a451adba4bc90696e38d3fc1f
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model.bin.index.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model.bin.index.json
+    sha256: 4fcf81599e6ea8d69ceda8acf3b72d1815ee091bd280d2142bb30157ad595a3b
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/special_tokens_map.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/special_tokens_map.json
+    sha256: 719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/tokenizer.model
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/tokenizer.model
+    sha256: 9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/tokenizer_config.json
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/tokenizer_config.json
+    sha256: cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model-00001-of-00002.bin
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model-00001-of-00002.bin
+    sha256: 092fe5e977cb8681d9b7b0d5c5bba7793da1398ce881cd364e70c477caace4ac
+  - repo: Jzzhang/NaVid
+    filename: navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model-00002-of-00002.bin
+    revision: 1f96dbdc5c24594220395beeb447cbee728a84a9
+    dest: model/navid-7b-full-224-video-fps-1-grid-2-r2r-rxr-training-split/pytorch_model-00002-of-00002.bin
+    sha256: 58bb8258c4ac8692971ea8264deec78bc493caa9e481ac47755f594ad9108668
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/added_tokens.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/added_tokens.json
+    sha256: aeafd330d1b60f4c73cd68f669f59ae6e66023772187b64f32dfec8fb9d58a07
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/config.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/config.json
+    sha256: 88d0197c25e1ab65c28566a495be1dd901d6ff53e0b2f4a5caa54eea7907d74c
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/generation_config.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/generation_config.json
+    sha256: 2b4818acc825ace1ce4a9daed9838645d103990a451adba4bc90696e38d3fc1f
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model.bin.index.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model.bin.index.json
+    sha256: 4fcf81599e6ea8d69ceda8acf3b72d1815ee091bd280d2142bb30157ad595a3b
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/special_tokens_map.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/special_tokens_map.json
+    sha256: 719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/tokenizer.model
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/tokenizer.model
+    sha256: 9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/tokenizer_config.json
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/tokenizer_config.json
+    sha256: cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00001-of-00002.bin
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00001-of-00002.bin
+    sha256: f187421f7cf15151de2a05075f1ceccd0ff4958ab61bf52f9b1c3152aab8b838
+  - repo: Jzzhang/Uni-NaVid
+    filename: uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00002-of-00002.bin
+    revision: 0437222534b2a19abeb20710bfd53c44c5bf3dd4
+    dest: model/uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00002-of-00002.bin
+    sha256: 8e892b7e4697c9024c328ebf93c99113a829b0ca5f1318de0c77903c4f23d1ac
+  - url: gs://sfr-vision-language-research/LAVIS/models/BLIP2/eva_vit_g.pth
+    dest: model/eva_vit_g.pth
+    sha256: 99d2bb36c6b52c94fe6e2e12373afb27de57ae81378c3d8c53bf0e83b0f4275f

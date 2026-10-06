@@ -1,0 +1,38 @@
+[project]
+name = "arena_planners_navid"
+version = "0.0.0"
+description = "NaVid and Uni-NaVid planner adapter for arena_planners bridge."
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "arena_planners",
+    "torch>=2.7",
+    "torchvision",
+    "transformers==4.31.0",
+    "accelerate==0.21.0",
+    "timm==0.6.13",
+    "sentencepiece>=0.2",
+    "numpy<2",
+    "pillow",
+    "pyyaml",
+]
+
+[tool.uv.sources]
+arena_planners = { git = "https://github.com/arena-planners/arena_planners.git", branch = "jazzy", subdirectory = "arena_planners" }
+
+[tool.setuptools]
+packages = []
+py-modules = []
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["navid", "uninavid"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["navid", "uninavid"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

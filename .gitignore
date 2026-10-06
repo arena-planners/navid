@@ -1,0 +1,6 @@
+/model/
+/model_zoo/
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
