@@ -11,6 +11,7 @@ dependencies = [
     "accelerate==0.21.0",
     "timm==0.6.13",
     "sentencepiece>=0.2",
+    "protobuf~=7.37",
     "numpy<2",
     "pillow",
     "pyyaml",
