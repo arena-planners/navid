@@ -94,8 +94,9 @@ planner forces it for the whole process.
 - EVA-ViT-g: https://storage.googleapis.com/sfr-vision-language-research/LAVIS/models/BLIP2/eva_vit_g.pth.
 
 The checkpoints carry a copy of the encoder that upstream ignores, the planner does the same and loads
-`eva_vit_g.pth`. The dependencies are pinned to the upstream stack where it matters (`transformers==4.31.0`, whose
-tokenizers wheels stop at Python 3.11, `accelerate==0.21.0`, `timm==0.6.13`), on current torch.
+`eva_vit_g.pth`. The dependencies are pinned near the upstream stack where it matters (`transformers==4.34.1` for
+upstream's 4.31.0, whose tokenizers wheels stop at Python 3.11, `accelerate==0.21.0`, `timm==0.6.13`), on current
+torch.
 
 The code is MIT, the vendored `navid/` and `uninavid/` packages keep their upstream headers, see LICENSE and
 ATTRIBUTION.md. Cite both papers when using this planner:

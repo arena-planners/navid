@@ -2,12 +2,12 @@
 name = "arena_planners_navid"
 version = "0.0.0"
 description = "NaVid and Uni-NaVid planner adapter for arena_planners bridge."
-requires-python = ">=3.10,<3.12"
+requires-python = "==3.12.*"
 dependencies = [
     "arena_planners",
     "torch>=2.7,<2.16",
     "torchvision",
-    "transformers==4.31.0",
+    "transformers==4.34.1",
     "accelerate==0.21.0",
     "timm==0.6.13",
     "sentencepiece>=0.2",
