@@ -138,8 +138,7 @@ class SpecialIds:
 
     @classmethod
     def from_tokenizer(cls, tokenizer) -> SpecialIds:
-        ids = [tokenizer(token, return_tensors="pt").input_ids[0][1:] for token in SPECIAL_TOKENS]
-        return cls(*ids)
+        return cls(*(torch.tensor([tokenizer.convert_tokens_to_ids(token)]) for token in SPECIAL_TOKENS))
 
 
 def splice(token_prompt: torch.Tensor, special: SpecialIds) -> torch.Tensor:
